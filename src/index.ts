@@ -1,7 +1,7 @@
 /**
  * @file meLight (melight)
  * meLight Studio — Pro RAW Color Grading & Darkroom Suite
- * Part of meCraft Creative & Document Suite
+ * Part of meApp Creative & Document Suite
  */
 
 import { StudioShell } from '@mecraft/studio-shell';
